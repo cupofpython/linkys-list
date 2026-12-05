@@ -1,4 +1,4 @@
-FROM cgr.dev/samcorp/nginx:1.31@sha256:df5365fe13eda47e64a32c95a2e93f6efd909d3fd4dab4e5fc26a2fe3b548450
+FROM cgr.dev/samcorp/nginx:1.31@sha256:7417b6903f9656353c199f5d92e3da3acb9df0d52d77a3409bbabd054a019513
 
 COPY . /usr/share/nginx/html/
 
