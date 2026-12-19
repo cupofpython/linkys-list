@@ -1,4 +1,4 @@
-FROM cgr.dev/samcorp/python:3.13-dev@sha256:86624ddb380765dc4365d62c3d6e8705cc3dfe7ab83dcf8c8ad03427a4d32f28
+FROM cgr.dev/samcorp/python:3.13-dev@sha256:2ec23c3da09934b2d57d3c7f4609c0ff7780c3b59e45056d85d4098177c88b2e
 
 WORKDIR /app
 
