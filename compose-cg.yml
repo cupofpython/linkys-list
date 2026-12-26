@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   db:
-    image: cgr.dev/samcorp/postgres:17@sha256:7cc2c66c93565a2a277ba29f7ddf0511dcc6c54558795edc66b2935a0123f450
+    image: cgr.dev/samcorp/postgres:17@sha256:243b7843f24d37da3b3bc3392b79f020a5388e3711009b6243302618444b5b08
     environment:
       POSTGRES_DB: todoapp
       POSTGRES_USER: todouser
